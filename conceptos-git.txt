@@ -1,0 +1,14 @@
+Repositorio:
+Es el lugar donde se almacena un proyecto y todos sus archivos dentro de Git.
+También guarda el historial de cambios realizados, permitiendo organizar 
+y recuperar versiones anteriores del trabajo.
+
+Commit:
+Un commit es un registro o “guardado” de los cambios realizados en un proyecto.
+Cada commit incluye una descripción corta para identificar qué modificaciones se hicieron.
+
+Push:
+El push es el comando que permite enviar los commits del repositorio local a 
+un repositorio remoto, como GitHub.
+De esta manera, otras personas pueden ver y trabajar con los cambios 
+actualizados del proyecto.

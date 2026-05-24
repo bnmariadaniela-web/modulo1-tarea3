@@ -1,0 +1,13 @@
+Git es importante en los proyectos de software 
+porque permite llevar un registro organizado de 
+los cambios realizados.
+
+Ayuda a los desarrolladores a trabajar en equipo 
+sin perder información y facilita corregir errores 
+regresando a versiones anteriores.
+
+Además, mejora la organización y el control del proyecto 
+durante todo el desarrollo.
+
+Por eso, Git es una herramienta fundamental en el 
+desarrollo de software actual.
